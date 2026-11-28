@@ -66,3 +66,7 @@ dist
 .pnp.*
 build
 logs.txt
+
+config.json
+*.docx
+samples/cliConfig.local.json
